@@ -1,3 +1,7 @@
+![Oncilla Midnight • subdomain-finder](docs/header.svg)
+
+> **Границы проверки:** Используйте только для доменов и инфраструктуры, на проверку которых у вас есть разрешение. DNS-запросы и перечисление внешних объектов при оформлении документации не запускались. Обложка — иллюстрация, не скриншот рабочего запуска.
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
