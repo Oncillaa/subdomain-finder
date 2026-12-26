@@ -1,4 +1,4 @@
-![Subdomain Finder — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![Subdomain Finder · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 > **Границы проверки:** Используйте только для доменов и инфраструктуры, на проверку которых у вас есть разрешение. DNS-запросы и перечисление внешних объектов при оформлении документации не запускались. Обложка — иллюстрация, не скриншот рабочего запуска.
 
